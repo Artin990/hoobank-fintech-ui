@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap");
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  background-color: #00040f;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+.text-gradient {
+  background: radial-gradient(
+    65% 65% at 70% 35%,
+    #e0f7f7 0%,
+    #9ae8ec 45%,
+    #33b3c7 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-blue-gradient {
+  background: linear-gradient(160deg, #e0f7f7 0%, #7ae0e4 50%, #33b3c7 100%);
+}
+
+.bg-black-gradient {
+  background: linear-gradient(145deg, #3d3d44 0%, #11101d 90%);
+}
+
+.bg-black-gradient-2 {
+  background: linear-gradient(-168deg, #3d3d44 0%, #11101d 90%);
+}
+
+.bg-discount-gradient {
+  background: linear-gradient(125deg, #272727 0%, #11101d 100%);
+}
+
+.box-shadow {
+  box-shadow: 0 20px 100px -10px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+  background: rgba(0, 150, 125, 0.1);
+}
+
+.feature-card {
+  background: transparent;
+  transition: background 0.3s ease;
+}
+
+.feature-card:hover {
+  background: linear-gradient(145deg, #3d3d44 0%, #11101d 90%);
+  box-shadow: 0 20px 100px -10px rgba(0, 0, 0, 0.1);
+}
+
+.feedback-card {
+  background: transparent;
+}
+
+.feedback-card:hover {
+  background: linear-gradient(145deg, #3d3d44 0%, #11101d 90%);
+}
+
+.blue__gradient {
+  background: linear-gradient(180deg, transparent 0%, #204d75 100%);
+  filter: blur(120px);
+}
+
+.pink__gradient {
+  background: linear-gradient(90deg, #f5c5f5 0%, #fc66fa 100%);
+  filter: blur(900px);
+}
+
+.white__gradient {
+  background: rgba(255, 255, 255, 0.6);
+  filter: blur(750px);
+}
+
+.sidebar {
+  animation: slide-top 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+@keyframes slide-top {
+  from {
+    transform: translateY(100px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .sidebar {
+    animation: none;
+  }
+}
